@@ -45,10 +45,17 @@
     list-style: none;
     margin: 0;
     padding: 0;
+text-align: center;
 }
 
 .nav > div {
     position: relative;
+}
+
+.nav > div > a.menu-link {
+    display: block;
+    margin: 0 auto;
+    text-align: center;
 }
 
 .nav .sub-menu {
