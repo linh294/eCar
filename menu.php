@@ -49,7 +49,8 @@
 .nav {
     display: flex;
     justify-content: center;   /* căn giữa cả thanh menu */
-    flex-wrap: wrap;
+flex-direction: row; 
+flex-wrap: wrap;
     gap: 12px;
     width: 100%;
     list-style: none;
@@ -59,6 +60,7 @@
 }
 
 .nav > div {
+display: block;
     position: relative;
     flex: 0 0 auto;            /* không co giãn, không chiếm hết hàng */
 }
