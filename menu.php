@@ -41,20 +41,32 @@
         background-color: white;
     }
 
+    .rowdetail
+    {
+        text-align:left;
+    }
+/* ===== MENU ===== */
 .nav {
+    display: flex;
+    justify-content: center;   /* căn giữa cả thanh menu */
+    flex-wrap: wrap;
+    gap: 12px;
+    width: 100%;
     list-style: none;
     margin: 0;
     padding: 0;
-text-align: center;
+    text-align: center;
 }
 
 .nav > div {
     position: relative;
+    flex: 0 0 auto;            /* không co giãn, không chiếm hết hàng */
 }
 
-.nav > div > a.menu-link {
-    display: block;
-    margin: 0 auto;
+.menu-link {
+    display: inline-block;
+    width: auto;
+    min-width: 160px;
     text-align: center;
 }
 
@@ -64,7 +76,7 @@ text-align: center;
     top: 100%;
     left: 0;
     z-index: 1000;
-    min-width: 200px;
+    min-width: 100%;
     max-height: 60vh;
     overflow-y: auto;
     background: #fff;
@@ -74,7 +86,7 @@ text-align: center;
     list-style: none;
 }
 
-.nav div:hover .sub-menu {
+.nav > div:hover .sub-menu {
     display: block;
 }
 
@@ -88,38 +100,10 @@ text-align: center;
     white-space: nowrap;
 }
 
-/* Mở menu lên trên, dùng cho thanh menu ở cuối trang */
+/* Mở submenu lên trên, chỉ dùng cho menu ở cuối trang */
 .nav.menu-up .sub-menu {
     top: auto;
     bottom: 100%;
-    padding: 0 0 0px 0;
-}
-
-    .rowdetail
-    {
-        text-align:left;
-    }
-
-    #menu
-    {
-        width:100%;
-        text-align:center;
-    }
-    
-.nav > div:nth-child(2) > a.menu-link {
-    display: block;
-    width: 100%;
-    max-width: 220px;   /* chỉnh theo ý bạn; Brands cũng nên cùng kích thước */
-    margin: 0 auto;
-    text-align: center;
-}
-
-.nav > div:nth-child(1) > a.menu-link {
-    display: block;
-    width: 100%;
-    max-width: 220px;
-    margin: 0 auto;
-    text-align: center;
 }
 </style>
 
@@ -132,7 +116,7 @@ text-align: center;
             <ul class="nav menu-up">
                 <li class="dropdown">
 		<div>
-                    <a class="btn btn-primary" style="color:white;" id="menu" href="/brands/index.php">Brands</a>
+                    <a class="btn btn-primary menu-link" style="color:white;" id="menu" href="/brands/index.php">Brands</a>
                     <ul class="sub-menu">
                         <?php foreach ($brands as $row): ?>
                             <li><a class="btn btn-primary" href="/brands/index.php?id=<?php echo $row['id'] ?>"><?php echo $row['name']; ?></a></li>
@@ -142,7 +126,7 @@ text-align: center;
                 </li>
          <li class="dropdown">
 		<div>
-                    <a class="btn btn-primary" style="color:white;" id="menu" href="/categories/index.php">Range of Cars</a>
+                    <a class="btn btn-primary menu-link" style="color:white;" id="menu" href="/categories/index.php">Range of Cars</a>
                     <ul class="sub-menu">
                         <?php foreach ($categories as $row): ?>
                             <li><a class="btn btn-primary" href="/categories/index.php?id=<?php echo $row['id'] ?>"><?php echo $row['category']; ?></a></li>
