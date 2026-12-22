@@ -108,27 +108,22 @@
         <td><a href="/aboutus" class="btn btn-primary" id="menu">About Us</a></td>
         <td>
             <ul class="nav menu-up">
-                <div>
+                <li class="dropdown">
                     <a class="btn btn-primary" style="color:white;" id="menu" href="/brands/index.php">Brands</a>
                     <ul class="sub-menu">
                         <?php foreach ($brands as $row): ?>
                             <li><a class="btn btn-primary" href="/brands/index.php?id=<?php echo $row['id'] ?>"><?php echo $row['name']; ?></a></li>
                         <?php endforeach; ?>
                     </ul>
-                </div>
-            </ul>
-        </td>
-
-        <td>
-            <ul class="nav menu-up">
-                <div>
+                </li>
+         <li class="dropdown">
                     <a class="btn btn-primary" style="color:white;" id="menu" href="/categories/index.php">Range of Cars</a>
                     <ul class="sub-menu">
                         <?php foreach ($categories as $row): ?>
                             <li><a class="btn btn-primary" href="/categories/index.php?id=<?php echo $row['id'] ?>"><?php echo $row['category']; ?></a></li>
                         <?php endforeach; ?>
                     </ul>
-                </div>
+                </li>
             </ul>
         </td>
 
