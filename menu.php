@@ -106,6 +106,21 @@ text-align: center;
         text-align:center;
     }
     
+.nav > div:nth-child(2) > a.menu-link {
+    display: block;
+    width: 100%;
+    max-width: 220px;   /* chỉnh theo ý bạn; Brands cũng nên cùng kích thước */
+    margin: 0 auto;
+    text-align: center;
+}
+
+.nav > div:nth-child(1) > a.menu-link {
+    display: block;
+    width: 100%;
+    max-width: 220px;
+    margin: 0 auto;
+    text-align: center;
+}
 </style>
 
 <table>
