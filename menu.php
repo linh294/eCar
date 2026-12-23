@@ -118,7 +118,9 @@ td.dropdown-cell .sub-menu {
     position: absolute;
     top: 100%;
     left: 0;
-    width: 100%;
+    width: auto;
+    min-width: 100%;
+    white-space: nowrap;
     z-index: 1000;
     background: #fff;
     border: 1px solid #ccc;
