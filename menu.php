@@ -120,8 +120,6 @@ td.dropdown-cell .sub-menu {
     left: 0;
     width: 100%;
     z-index: 1000;
-    max-height: 60vh;
-    overflow-y: auto;
     background: #fff;
     border: 1px solid #ccc;
     padding: 0;
