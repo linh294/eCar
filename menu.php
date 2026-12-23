@@ -107,14 +107,14 @@
 <table>
     
     <tr>                
-        <td><a class="btn btn-primary menu-link" href="/" id="menu">Home Page</a></td>
-        <td><a href="/aboutus" class="btn btn-primary menu-link" id="menu">About Us</a></td>
+        <td><a class="btn btn-primary menu-link" style="height:60px; padding:0;" href="/">Home Page</a></td>
+        <td><a href="/aboutus" class="btn btn-primary menu-link" style="height:60px; padding:0;">About Us</a></td>
         <td>
 	<div style="width:100%; text-align:center;">
             <ul class="nav">
                 <li>
 		<div>
-                    <a class="btn btn-primary menu-link" style="color:white;" id="menu" href="/brands/index.php">Brands</a>
+                    <a class="btn btn-primary menu-link" style="color:white;" href="/brands/index.php">Brands</a>
                     <ul class="sub-menu">
                         <?php foreach ($brands as $row): ?>
                             <li><a class="btn btn-primary" href="/brands/index.php?id=<?php echo $row['id'] ?>"><?php echo $row['name']; ?></a></li>
@@ -124,7 +124,7 @@
                 </li>
          <li>
 		<div>
-                    <a class="btn btn-primary menu-link" style="color:white;" id="menu" href="/categories/index.php">Range of Cars</a>
+                    <a class="btn btn-primary menu-link" style="color:white;" href="/categories/index.php">Range of Cars</a>
                     <ul class="sub-menu">
                         <?php foreach ($categories as $row): ?>
                             <li><a class="btn btn-primary" href="/categories/index.php?id=<?php echo $row['id'] ?>"><?php echo $row['category']; ?></a></li>
@@ -136,7 +136,7 @@
 	</div>
         </td>
 
-        <td><a href="/preowned" class="btn btn-primary menu-link" id="menu">PreOwned Cars</a></td>
-        <td><a href="/contactus" class="btn btn-primary menu-link" id="menu">Contact Us</a></td>
+        <td><a href="/preowned" class="btn btn-primary menu-link" style="height:60px; padding:0;">PreOwned Cars</a></td>
+        <td><a href="/contactus" class="btn btn-primary menu-link" style="height:60px; padding:0;">Contact Us</a></td>
     </tr>           
 </table>
