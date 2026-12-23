@@ -102,6 +102,10 @@
     display: block;
     white-space: nowrap;
 }
+
+.nav > li:first-child {
+    border-right: 1px solid black;
+}
 </style>
 
 <table>
@@ -122,6 +126,8 @@
                     </ul>
 		</div>
                 </li>
+</td>
+<td>
          <li>
 		<div>
                     <a class="btn btn-primary menu-link" style="color:white;" href="/categories/index.php">Range of Cars</a>
