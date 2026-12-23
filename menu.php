@@ -106,6 +106,37 @@
 .nav > li:first-child {
     border-right: 1px solid black;
 }
+
+/* Ô chứa dropdown */
+td.dropdown-cell {
+    position: relative;
+}
+
+/* Submenu mở xuống dưới nút, khi hover vào ô */
+td.dropdown-cell .sub-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    max-height: 60vh;
+    overflow-y: auto;
+    background: #fff;
+    border: 1px solid #ccc;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+td.dropdown-cell:hover .sub-menu {
+    display: block;
+}
+
+td.dropdown-cell .sub-menu a {
+    display: block;
+    white-space: nowrap;
+}
 </style>
 
 <table>
@@ -113,7 +144,7 @@
     <tr>                
         <td><a class="btn btn-primary menu-link" style="height:60px; padding:0;" href="/">Home Page</a></td>
         <td><a href="/aboutus" class="btn btn-primary menu-link" style="height:60px; padding:0;">About Us</a></td>
-        <td>
+        <td class="dropdown-cell">
                     <a class="btn btn-primary menu-link" style="color:white;" href="/brands/index.php">Brands</a>
                     <ul class="sub-menu">
                         <?php foreach ($brands as $row): ?>
@@ -121,7 +152,7 @@
                         <?php endforeach; ?>
                     </ul>
 	</td>
-	<td>
+	<td class="dropdown-cell">
                     <a class="btn btn-primary menu-link" style="color:white;" href="/categories/index.php">Range of Cars</a>
                     <ul class="sub-menu">
                         <?php foreach ($categories as $row): ?>
