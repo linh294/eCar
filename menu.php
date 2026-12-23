@@ -53,25 +53,36 @@
     justify-content: center;
     flex-wrap: nowrap;
     gap: 12px;
+width: 100%;
+height: 100%;
     list-style: none;
     margin: 0;
     padding: 0;
-width: 100%;
-height: 100%;
 }
 
 .nav > li {
     position: relative;        /* sub-menu định vị theo mục này */
-    display: block;
+    flex: 1 1 0;               /* mỗi mục chia đều chiều rộng */
+    display: flex;
+    height: 100%;
 }
 
 .nav > li > div {
     position: relative;
+flex: 1 1 auto;
+    display: flex;
+    height: 100%;
 }
 
 .menu-link {
-    display: inline-block;
-    min-width: 160px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 1 1 auto;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    box-sizing: border-box;
     text-align: center;
 }
 
