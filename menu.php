@@ -107,8 +107,8 @@
 <table>
     
     <tr>                
-        <td><a class="btn btn-primary" href="/" id="menu">Home Page</a></td>
-        <td><a href="/aboutus" class="btn btn-primary" id="menu">About Us</a></td>
+        <td><a class="btn btn-primary menu-link" href="/" id="menu">Home Page</a></td>
+        <td><a href="/aboutus" class="btn btn-primary menu-link" id="menu">About Us</a></td>
         <td>
 	<div style="width:100%; text-align:center;">
             <ul class="nav">
@@ -136,7 +136,7 @@
 	</div>
         </td>
 
-        <td><a href="/preowned" class="btn btn-primary" id="menu">PreOwned Cars</a></td>
-        <td><a href="/contactus" class="btn btn-primary" id="menu">Contact Us</a></td>
+        <td><a href="/preowned" class="btn btn-primary menu-link" id="menu">PreOwned Cars</a></td>
+        <td><a href="/contactus" class="btn btn-primary menu-link" id="menu">Contact Us</a></td>
     </tr>           
 </table>
