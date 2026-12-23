@@ -50,27 +50,20 @@
 .nav {
     display: flex;
     flex-direction: row;
-    justify-content: center;
-    flex-wrap: nowrap;
-    gap: 12px;
-width: 100%;
-height: 100%;
-    list-style: none;
+    width: 100%;
+    height: 60px;              /* chỉnh chiều cao thanh menu tại đây */
     margin: 0;
     padding: 0;
+    list-style: none;
 }
 
 .nav > li {
-    position: relative;        /* sub-menu định vị theo mục này */
     flex: 1 1 0;               /* mỗi mục chia đều chiều rộng */
-    display: flex;
     height: 100%;
+    position: relative;
 }
 
 .nav > li > div {
-    position: relative;
-flex: 1 1 auto;
-    display: flex;
     height: 100%;
 }
 
@@ -78,12 +71,11 @@ flex: 1 1 auto;
     display: flex;
     align-items: center;
     justify-content: center;
-    flex: 1 1 auto;
     width: 100%;
     height: 100%;
     margin: 0;
     box-sizing: border-box;
-    text-align: center;
+    color: white;
 }
 
 .nav .sub-menu {
@@ -91,25 +83,19 @@ flex: 1 1 auto;
     position: absolute;
     top: 100%;
     left: 0;
+    width: 100%;
     z-index: 1000;
-    min-width: 100%;
     max-height: 60vh;
     overflow-y: auto;
     background: #fff;
     border: 1px solid #ccc;
-    padding: 10px 0 0 0;
+    padding: 0;
     margin: 0;
     list-style: none;
 }
 
-/* Hover vào li (cha) thì hiện submenu */
 .nav > li:hover > div > .sub-menu {
     display: block;
-}
-
-.nav .sub-menu li {
-    display: block;
-    width: 100%;
 }
 
 .nav .sub-menu a {
